@@ -43,9 +43,6 @@ public class Gallows {
     public String getChosenWord() {
         return chosenWord;
     }
-    public boolean checkWord(char letter) {
-        return chosenWord.contains(String.valueOf(letter));
-    }
     public void drawGallows(int mxHp, int hp) {
 
             int used = mxHp - hp;

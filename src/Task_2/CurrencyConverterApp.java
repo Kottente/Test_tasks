@@ -1,6 +1,6 @@
 package Task_2;
 
-import java.util.Arrays;
+
 
 public class CurrencyConverterApp {
     private static final double USD_TO_EUR = 0.85;
@@ -8,14 +8,6 @@ public class CurrencyConverterApp {
     private static final double USD_TO_JPY = 110.25;
     private static final double USD_TO_RUB = 75.50;
     private static final double USD_TO_CNY = 6.45;
-    private static final String[] CURRENCIES = {
-            "USD - Доллар США",
-            "EUR - Евро",
-            "GBP - Фунт стерлингов",
-            "JPY - Японская иена",
-            "RUB - Российский рубль",
-            "CNY - Китайский юань"
-    };
     private static final String[] CURRENCY_CODES = {"USD", "EUR", "GBP", "JPY", "RUB", "CNY"};
 
     private static double convertToUSD(double amount, int currencyIndex) {
